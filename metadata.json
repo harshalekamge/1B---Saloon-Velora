@@ -1,0 +1,7 @@
+{
+  "name": "Saloon Velora - Luxury Beauty Experience",
+  "description": "An elegant, high-end salon website featuring modern UI, 3D backgrounds, and a Gemini-powered beauty consultant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
