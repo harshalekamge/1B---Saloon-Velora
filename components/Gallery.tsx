@@ -2,18 +2,18 @@
 import React from 'react';
 
 const galleryImages = [
-  { id: 1, url: 'https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&q=80&w=1200', title: 'The Sanctuary', category: 'Interior', gridClass: 'md:col-span-2 md:row-span-2' },
-  { id: 2, url: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&q=80&w=800', title: 'Bridal Couture', category: 'Styling', gridClass: 'md:col-span-1 md:row-span-1' },
+  { id: 1, url: 'https://i.pinimg.com/736x/68/05/7c/68057cfb77d54ad1232215b6ce71a3c3.jpg', title: 'The Sanctuary', category: 'Interior', gridClass: 'md:col-span-2 md:row-span-2' },
+  { id: 2, url: 'https://i.pinimg.com/1200x/a5/bc/07/a5bc07ddc3f6890de0fef0d37b0a49cc.jpg', title: 'Bridal Couture', category: 'Styling', gridClass: 'md:col-span-1 md:row-span-1' },
   { id: 3, url: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&q=80&w=800', title: 'Artisan Nails', category: 'Aesthetics', gridClass: 'md:col-span-1 md:row-span-1' },
-  { id: 4, url: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&q=80&w=1200', title: 'Skin Rituals', category: 'Facial', gridClass: 'md:col-span-2 md:row-span-1' },
-  { id: 5, url: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=800', title: 'Zen Moments', category: 'Wellness', gridClass: 'md:col-span-1 md:row-span-1' },
-  { id: 6, url: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&q=80&w=800', title: 'High-Fashion Cut', category: 'Hair', gridClass: 'md:col-span-1 md:row-span-1' },
-  { id: 7, url: 'https://images.unsplash.com/photo-1596178065887-1198b6148b2b?auto=format&fit=crop&q=80&w=800', title: 'Luxury Elixirs', category: 'Products', gridClass: 'md:col-span-1 md:row-span-1' },
-  { id: 8, url: 'https://images.unsplash.com/photo-1520194462974-ad6d2a2c2b85?auto=format&fit=crop&q=80&w=1200', title: 'Bespoke Balayage', category: 'Color', gridClass: 'md:col-span-2 md:row-span-1' },
+  { id: 4, url: 'https://i.pinimg.com/736x/47/db/94/47db94b9af802d5939b6c2725dc57868.jpg', title: 'Skin Rituals', category: 'Facial', gridClass: 'md:col-span-2 md:row-span-1' },
+  { id: 5, url: 'https://i.pinimg.com/1200x/83/08/ae/8308ae065f6981ce3716760be8124943.jpg', title: 'Zen Moments', category: 'Wellness', gridClass: 'md:col-span-1 md:row-span-1' },
+  { id: 6, url: 'https://i.pinimg.com/1200x/0e/36/fc/0e36fc2c6dead53f66b979babc2df4dd.jpg', title: 'High-Fashion Cut', category: 'Hair', gridClass: 'md:col-span-1 md:row-span-1' },
+  { id: 7, url: 'https://i.pinimg.com/736x/d6/96/9e/d6969ec0bc570b8e87af083c136f1f2f.jpg', title: 'Luxury Elixirs', category: 'Products', gridClass: 'md:col-span-1 md:row-span-1' },
+  { id: 8, url:  'https://i.pinimg.com/736x/11/bb/03/11bb03f71265a537fcb9936a99ad5388.jpg', title: 'Bespoke Balayage', category: 'Color', gridClass: 'md:col-span-2 md:row-span-1' },
   { id: 9, url: 'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&q=80&w=800', title: 'Glow Artistry', category: 'Makeup', gridClass: 'md:col-span-1 md:row-span-1' },
-  { id: 10, url: 'https://images.unsplash.com/photo-1519415510236-85592ac59c63?auto=format&fit=crop&q=80&w=1200', title: 'Aesthetic Focus', category: 'Beauty', gridClass: 'md:col-span-1 md:row-span-1' },
+  { id: 10, url: 'https://i.pinimg.com/736x/24/ff/63/24ff6347e8a93747c35b7c0181386934.jpg', title: 'Aesthetic Focus', category: 'Beauty', gridClass: 'md:col-span-1 md:row-span-1' },
   { id: 11, url: 'https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&q=80&w=1200', title: 'Velvet Glow', category: 'Skin', gridClass: 'md:col-span-1 md:row-span-1' },
-  { id: 12, url: 'https://images.unsplash.com/photo-1595475241949-0f024bd1716b?auto=format&fit=crop&q=80&w=1200', title: 'Modern Muse', category: 'Editorial', gridClass: 'md:col-span-2 md:row-span-2' },
+  { id: 12, url: 'https://i.pinimg.com/1200x/80/bd/34/80bd3441fa0203f9150d997608fdd845.jpg', title: 'Modern Muse', category: 'Editorial', gridClass: 'md:col-span-2 md:row-span-2' },
 ];
 
 export const Gallery: React.FC = () => {

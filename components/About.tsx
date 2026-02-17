@@ -22,7 +22,7 @@ export const About: React.FC = () => {
                 </div>
                 {/* Fixed Facial Wellness Image with better clarity and vibrant tones */}
                 <div className="rounded-2xl overflow-hidden aspect-[3/4] luxury-shadow grayscale hover:grayscale-0 transition-all duration-700">
-                  <img src="https://images.unsplash.com/photo-1512290902247-38416d639b74?auto=format&fit=crop&q=80&w=1000" className="w-full h-full object-cover" alt="Facial Therapy Ritual" />
+                  <img src="https://i.pinimg.com/1200x/6a/bf/ed/6abfed6628bc7cc4d441d43f47c22fae.jpg" className="w-full h-full object-cover" alt="Facial Therapy Ritual" />
                 </div>
               </div>
             </div>
