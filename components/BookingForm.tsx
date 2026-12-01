@@ -32,7 +32,7 @@ export const BookingForm: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="font-bold">Elite Location</h4>
-                  <p className="text-sm text-rose-100/50">123 Beauty Blvd, Colombo 07</p>
+                  <p className="text-sm text-rose-100/50">167, Sri Jayawardenepura Kotte 10100</p>
                 </div>
               </div>
             </div>

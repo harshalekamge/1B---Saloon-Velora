@@ -9,7 +9,7 @@ const SERVICES: Service[] = [
     category: 'hair',
     description: 'A bespoke architectural cut designed around your unique facial structure.',
     icon: 'fa-scissors',
-    price: '$75'
+    price: 'LKR 5,500'
   },
   {
     id: 's2',
@@ -17,7 +17,7 @@ const SERVICES: Service[] = [
     category: 'skin',
     description: 'High-performance cellular renewal using crushed pearl and botanical stem cells.',
     icon: 'fa-gem',
-    price: '$120'
+    price: 'LKR 12,500'
   },
   {
     id: 's3',
@@ -25,7 +25,7 @@ const SERVICES: Service[] = [
     category: 'nails',
     description: 'Hand-painted miniature art combined with Japanese silk strengthening.',
     icon: 'fa-wand-sparkles',
-    price: '$65'
+    price: 'LKR 6,500'
   },
   {
     id: 's4',
@@ -33,7 +33,7 @@ const SERVICES: Service[] = [
     category: 'makeup',
     description: 'High-definition contouring and lighting techniques for camera-ready perfection.',
     icon: 'fa-palette',
-    price: '$150'
+    price: 'LKR 15,000'
   },
   {
     id: 's5',
@@ -41,7 +41,7 @@ const SERVICES: Service[] = [
     category: 'wellness',
     description: 'Deep tissue therapy using heated volcanic stones and essential jasmine oil.',
     icon: 'fa-lotus',
-    price: '$180'
+    price: 'LKR 18,500'
   },
   {
     id: 's6',
@@ -49,7 +49,7 @@ const SERVICES: Service[] = [
     category: 'hair',
     description: 'Intensive molecular repair for chemically treated hair using pure silk lipids.',
     icon: 'fa-feather-pointed',
-    price: '$95'
+    price: 'LKR 9,500'
   }
 ];
 
